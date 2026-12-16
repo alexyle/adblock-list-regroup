@@ -16,7 +16,7 @@ Last update: 2026-12-16
 
 Filter: 141
 
-Rule: 2020911
+Rule: 2010488
 
 ![Number of Rules Over Time](rules-graph.png)
 
