@@ -12,11 +12,11 @@ https://raw.githubusercontent.com/alexyle/adblock-list-regroup/main/adblock-list
 
 ## Info
 
-Last update: 2026-12-25
+Last update: 2026-12-26
 
 Filter: 141
 
-Rule: 2030417
+Rule: 2021950
 
 ![Number of Rules Over Time](rules-graph.png)
 
